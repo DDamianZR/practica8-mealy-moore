@@ -1,0 +1,8 @@
+{
+  "name": "practica8-mealy-moore",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  }
+}
